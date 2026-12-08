@@ -1,77 +1,143 @@
 <div align="center">
 
-# Vo Dinh Hoang Anh
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:164E63,100:0891B2&amp;height=145&amp;section=header" width="100%" alt="Decorative cybersecurity portfolio banner" />
 
-**Cybersecurity Research · Security Engineering · Software Development**
+# Võ Đình Hoàng Anh
 
-*Evidence-driven research. Secure systems. Practical engineering.*
+**Cybersecurity Research · Security Engineering · Applied Machine Learning**
 
-[Research](#featured-research--aegispulse--cyrp) · [Projects](#selected-projects) · [Technology](#technical-focus) · [Principles](#engineering-principles)
+*From endpoint security telemetry to evidence-driven vulnerability prioritization.*
+
+[![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Research-0E7490?style=for-the-badge&logo=hackthebox&logoColor=white)](#featured-research)
+[![Security Engineering](https://img.shields.io/badge/Security-Engineering-334155?style=for-the-badge&logo=shield&logoColor=white)](#research-architecture)
+[![Machine Learning](https://img.shields.io/badge/Applied-Machine%20Learning-0E7490?style=for-the-badge&logo=python&logoColor=white)](#technology-stack)
+
+**[Featured Research](#featured-research) · [Architecture](#research-architecture) · [Technology](#technology-stack) · [Research Recognition](#research-recognition)**
 
 </div>
 
 ---
 
-## About
+## About me
 
-I work at the intersection of cybersecurity research and software engineering. My interests include **vulnerability risk prioritization**, **endpoint security telemetry**, applied machine learning, secure backend development, and infrastructure operations.
+I work at the intersection of cybersecurity research and software engineering, with a focus on **endpoint security, vulnerability risk prioritization, and applied machine learning**.
 
-My approach: distinguish implemented features from validated results, document limitations, and support technical claims with reproducible evidence.
+My goal is to build security systems that transform technical observations into actionable, explainable decisions — grounded in reproducible evidence rather than unsupported claims.
 
-## Featured research — AegisPulse / CYRP
+## Featured research
 
-**AI-assisted cybersecurity risk prioritization and endpoint-security research**
+<div align="center">
 
-![Research](https://img.shields.io/badge/Focus-Cybersecurity%20Research-2563eb?style=flat-square) ![Status](https://img.shields.io/badge/Status-Active%20Development-15803d?style=flat-square) ![Access](https://img.shields.io/badge/Repository-Private-64748b?style=flat-square)
+<h2>AegisPulse / CYRP</h2>
 
-AegisPulse / CYRP explores how endpoint observations, vulnerability intelligence, contextual data, and machine-learning-assisted scoring can support the **relative prioritization of cybersecurity risks**.
+<strong>AI-assisted endpoint security and vulnerability prioritization platform</strong>
 
-**Engineering and research scope**
+<br /><br />
 
-- Endpoint security monitoring and inventory integration with **Wazuh**.
-- Web applications and APIs built with **TypeScript / NestJS**.
-- Structured risk, vulnerability, and history data managed with **PostgreSQL / Prisma**.
-- An experimental **Python / XGBoost** inference workflow for risk ranking.
+![Research prototype](https://img.shields.io/badge/Project-Academic%20Research%20Prototype-0E7490?style=flat-square)
+![Repository](https://img.shields.io/badge/Repository-Private-475569?style=flat-square)
+![Domain](https://img.shields.io/badge/Domain-Endpoint%20Security-0369A1?style=flat-square)
 
-**Academic recognition**
+</div>
+
+**The challenge:** identifying vulnerabilities is only the first step. Security teams must also determine which findings deserve attention first, especially when remediation resources are limited.
+
+**The research:** CYRP explores the integration of endpoint observations, vulnerability intelligence, contextual information, and machine-learning-assisted scoring to support relative vulnerability risk prioritization.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>01 / Endpoint security</strong>
+      <br /><br />
+      Wazuh-based security monitoring, endpoint telemetry, and inventory integration.
+    </td>
+    <td width="50%" valign="top">
+      <strong>02 / Vulnerability intelligence</strong>
+      <br /><br />
+      CVE and CVSS information as inputs to structured vulnerability assessment.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <strong>03 / Machine learning</strong>
+      <br /><br />
+      Experimental XGBoost inference and percentile-based relative risk ranking.
+    </td>
+    <td valign="top">
+      <strong>04 / Security platform engineering</strong>
+      <br /><br />
+      Backend APIs, persistent vulnerability records, and web-based presentation of findings.
+    </td>
+  </tr>
+</table>
+
+### Research architecture
+
+The following diagram illustrates the **high-level research workflow**, not the complete deployment topology.
+
+```mermaid
+flowchart TD
+    A["Endpoint security telemetry"] --> B["Wazuh monitoring & assessment"]
+    B --> C["CYRP data integration"]
+    D["Vulnerability intelligence"] --> C
+    C --> E["XGBoost scoring & relative ranking"]
+    E --> F["Risk prioritization results"]
+    C --> G["Structured data & history"]
+    F --> H["Web interface"]
+    G --> H
+```
+
+> [!IMPORTANT]
+> **Research integrity.** The current AI risk score is an experimental, uncalibrated model output, not a verified probability of exploitation or attack. Percentiles describe relative rank within a reference distribution. The platform is an academic research prototype, not a production-ready security product.
+
+## Technology stack
+
+<div align="center">
+
+**Security & research**
+
+![Wazuh](https://img.shields.io/badge/Wazuh-Endpoint%20Security-0E7490?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-ML%20Inference-B45309?style=for-the-badge)
+
+**Application & data engineering**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-171717?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-164E63?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-334155?style=for-the-badge&logo=prisma&logoColor=white)
+
+</div>
+
+## Research recognition
 
 - Award-recognized student scientific research project.
 - Participation in an international scientific conference.
 
-*The official award name, conference details, participation role, and publication status will be added when verified. Participation does not imply paper acceptance or publication.*
-
-> **Research integrity:** CYRP's current AI risk score is an experimental, uncalibrated model output. It is **not** a verified probability of attack or exploitation. The source repository remains private while research and development continue; unpublished assets and security-sensitive details are not shared here.
-
-## Selected projects
-
-| Project | Focus | Stack |
-| --- | --- | --- |
-| [**Coffee Shop Management System**](https://github.com/VoDinhHoangAnh/Cofee-Shop-Management-System) | Full-stack administration and point-of-sale workflows, catalog and order management | Next.js · React · TypeScript · MongoDB |
-| [**Landslide Warning Software**](https://github.com/VoDinhHoangAnh/Landslide-Warning-Software) | Prototype for geospatial landslide analysis and environmental-data workflows; **not** an operational emergency-warning service | React · Vite · Python · FastAPI · Mapbox |
-| **Enterprise Internal Web Platform** *(private collaboration)* | Business application engineering, backend/data workflows, testing and deployment | NestJS · PostgreSQL · Prisma · Linux |
-
-For the enterprise project, I share only a high-level description. Its source code, customer data, infrastructure configuration, and internal documents are not published.
-
-## Technical focus
-
-| Area | Technologies and topics |
-| --- | --- |
-| **Cybersecurity** | Endpoint monitoring, Wazuh, vulnerability assessment, security telemetry, risk prioritization |
-| **AI and data** | Python, XGBoost, model evaluation, PostgreSQL, MongoDB |
-| **Backend and web** | TypeScript, Node.js, NestJS, Next.js, React, Prisma |
-| **Infrastructure and delivery** | Linux, Git, CI/CD, automated testing, deployment workflows |
+Official award and conference details are not listed pending verification. Conference participation does not imply paper acceptance or publication.
 
 ## Engineering principles
 
-- **Evidence before claims:** separate observations, tests, hypotheses, and unverified assumptions.
-- **Security by design:** safeguard credentials, enterprise information, and research assets.
-- **Reproducibility:** provide architectures, dependencies, verification steps, and known limitations.
-- **Reviewability:** prefer focused changes, meaningful documentation, and traceable decisions.
+| Principle | Approach |
+| :--- | :--- |
+| **Evidence first** | Distinguish implemented functionality, validated results, hypotheses, and limitations. |
+| **Security by design** | Protect credentials, endpoint data, and unpublished research assets. |
+| **Reproducibility** | Favor traceable methods, documented assumptions, and verifiable evaluation. |
+| **Practical engineering** | Build maintainable systems and communicate their real operational boundaries. |
 
 ---
 
 <div align="center">
 
-<sub>Cybersecurity research · Evidence-based engineering · Secure software systems</sub>
+**Research with evidence. Engineer with security. Build with purpose.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-VoDinhHoangAnh-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/VoDinhHoangAnh)
+
+<sub>CYRP source code remains private. This profile shares only a high-level research overview.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,50:164E63,100:0891B2&amp;height=85&amp;section=footer" width="100%" alt="" />
 
 </div>
